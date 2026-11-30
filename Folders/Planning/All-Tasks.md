@@ -4,8 +4,8 @@
 ## To-Do
 ---
 - [ ] Make the visual identity of the game
-	- [ ] Decide on the color palatte
-	- [ ] Make the logo
+	- [X] Decide on the color palatte
+	- [X] Make the logo
 	- [ ] Make the main menu bg
 ---
 - [ ] Publish the game demo on itch.io
