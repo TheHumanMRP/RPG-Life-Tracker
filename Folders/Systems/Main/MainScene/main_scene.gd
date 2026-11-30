@@ -13,7 +13,7 @@ func _init() -> void:
 
 
 func _ready() -> void:
-	SignalBus.switch_scene.connect(switch_scenes)
+	SignalBus.switch_scene.connect(_on_switch_scene)
 
 	_add_one_time_scenes()
 
@@ -39,7 +39,7 @@ func _add_right_click_menu() -> void:
 # SCENE MANAGEMENT
 # ==============================================================================
 
-func switch_scenes(new_scene: Node) -> void:
+func _on_switch_scene(new_scene: Node) -> void:
 	_clear_all_children()
 
 	self.add_child(new_scene)
