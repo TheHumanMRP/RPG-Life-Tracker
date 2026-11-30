@@ -6,7 +6,7 @@
 - [ ] Make a custom button with proper formatting and all
 	- [ ] Make it use the theme
 	- [ ] Make the margin
-	- [ ] Make 
+	- [ ] Change all the buttons to use custom buttons
 ---
 - [ ] Make the visual identity of the game
 	- [X] Decide on the color palatte
