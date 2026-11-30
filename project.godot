@@ -13,7 +13,7 @@ config_version=5
 config/name="RPG-Life-Tracker"
 run/main_scene="uid://ecea6tey6wa5"
 config/features=PackedStringArray("4.7", "GL Compatibility")
-config/icon="uid://d1h2tu21wmlwn"
+config/icon="uid://djrbro46aanoe"
 
 [autoload]
 
