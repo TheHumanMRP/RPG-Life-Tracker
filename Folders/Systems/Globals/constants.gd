@@ -58,7 +58,3 @@ const PATH_TO_HOTBAR_SLOT: String = "res://Folders/Systems/InventorySystem/Hotba
 const PATH_TO_RIGHT_CLICK_MENU: String = "res://Folders/Systems/Input/RightClickMenu/right_click_menu.tscn"
 const PATH_TO_TEXT_INPUT_BOX: String = "res://Folders/Systems/Input/TextInputBox/text_input_box.tscn"
 const PATH_TO_CONFORMATION_BOX: String = "res://Folders/Systems/Input/ConformationBox/conformation_box.tscn"
-
-# Save Manager & Online Backup
-const PATH_TO_ONLINE_BACKUP_SCENE: String = "res://Folders/Systems/SaveManager/OnlineBackup/online_backup.tscn"
-const PATH_TO_BACKING_UP_ONLINE_DATA_LOADING_SCENE: String = "res://Folders/Systems/SaveManager/OnlineBackup/backing_up_online_data_loading_scene.tscn"

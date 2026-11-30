@@ -30,23 +30,10 @@ func _add_one_time_scenes() -> void:
 	# `Fix the conformation box bug in quit dungeon in death menu` is the name of the task
 	_add_right_click_menu()
 
-	_add_online_backup_node()
-
-	_add_backing_up_online_data_loading_scene()
-
 
 func _add_right_click_menu() -> void:
 	var right_click_menu: Node = _get_new_scene(Constants.PATH_TO_RIGHT_CLICK_MENU)
 	important_stuff_canvas_layer.add_child(right_click_menu)
-
-
-func _add_online_backup_node() -> void:
-	var online_backup_scene: Node = _get_new_scene(Constants.PATH_TO_ONLINE_BACKUP_SCENE)
-	important_stuff_canvas_layer.add_child(online_backup_scene)
-
-func _add_backing_up_online_data_loading_scene() -> void:
-	var backing_up_online_data_loading_scene: Node = _get_new_scene(Constants.PATH_TO_BACKING_UP_ONLINE_DATA_LOADING_SCENE)
-	important_stuff_canvas_layer.add_child(backing_up_online_data_loading_scene)
 
 # ==============================================================================
 # SCENE MANAGEMENT
