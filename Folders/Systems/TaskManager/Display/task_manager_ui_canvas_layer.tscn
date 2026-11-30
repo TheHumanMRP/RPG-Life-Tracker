@@ -1,10 +1,11 @@
 [gd_scene format=3 uid="uid://dgcrca6nf3v6o"]
 
-[ext_resource type="Script" uid="uid://dqkbm8av1i4gx" path="res://Folders/Systems/TaskManager/Display/task_manager_ui_canvas_layer.gd" id="1_sajli"]
-[ext_resource type="PackedScene" uid="uid://begy5501tfsx6" path="res://Folders/Systems/TaskManager/TaskGrid/task_grid.tscn" id="2_d843k"]
+[ext_resource type="Script" uid="uid://dqkbm8av1i4gx" path="res://Folders/Systems/TaskManager/Display/task_manager_ui_canvas_layer.gd" id="1_pqeci"]
+[ext_resource type="Script" uid="uid://b2q4bgckmbgh1" path="res://Folders/Systems/TaskManager/Display/task_manager_ui.gd" id="2_4v3rg"]
+[ext_resource type="PackedScene" uid="uid://begy5501tfsx6" path="res://Folders/Systems/TaskManager/TaskGrid/task_grid.tscn" id="3_nhapd"]
 
 [node name="Task_Manager_UI_Canvas_Layer" type="CanvasLayer" unique_id=576735466]
-script = ExtResource("1_sajli")
+script = ExtResource("1_pqeci")
 
 [node name="TaskManagerUI" type="Control" parent="." unique_id=174053546]
 layout_mode = 3
@@ -13,6 +14,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("2_4v3rg")
 
 [node name="MarginContainer" type="MarginContainer" parent="TaskManagerUI" unique_id=97997419]
 layout_mode = 1
@@ -26,5 +28,5 @@ theme_override_constants/margin_top = 20
 theme_override_constants/margin_right = 20
 theme_override_constants/margin_bottom = 20
 
-[node name="Task_Grid" parent="TaskManagerUI/MarginContainer" unique_id=77195755 instance=ExtResource("2_d843k")]
+[node name="Task_Grid" parent="TaskManagerUI/MarginContainer" unique_id=77195755 instance=ExtResource("3_nhapd")]
 layout_mode = 2

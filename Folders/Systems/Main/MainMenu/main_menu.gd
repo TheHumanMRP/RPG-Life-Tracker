@@ -45,7 +45,7 @@ func _on_dungeon_selection_menu_button_pressed() -> void:
 	pass
 
 func _on_task_manager_button_pressed() -> void:
-	SignalBus.switch_scene.emit(_get_scene(Constants.PATH_TO_TASK_MANAGER))
+	SignalBus.switch_scene.emit(_get_scene(Constants.PATH_TO_TASK_MANAGER_CANVAS_LAYER))
 
 func _on_quit_game_button_pressed() -> void:
 	SignalBus.quit_game.emit()

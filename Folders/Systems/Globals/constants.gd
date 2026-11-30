@@ -47,7 +47,7 @@ const PATH_TO_MAIN_MENU: String = "res://Folders/Systems/Main/MainMenu/main_menu
 const PATH_TO_DEATH_MENU: String = "res://Folders/Systems/DungeonRelated/DeathMenu/death_menu.tscn"
 
 # Task Manager
-const PATH_TO_TASK_MANAGER: String = "res://Folders/Systems/TaskManager/Display/TaskManagerCanvasLayer/task_manager_ui_canvas_layer.tscn"
+const PATH_TO_TASK_MANAGER_CANVAS_LAYER: String = "res://Folders/Systems/TaskManager/Display/task_manager_ui_canvas_layer.tscn"
 const PATH_TO_TASK_ENTRY_SCENE: String = "res://Folders/Systems/TaskManager/TaskEntry/task_entry_scene.tscn"
 
 # Inventory & Hotbar
