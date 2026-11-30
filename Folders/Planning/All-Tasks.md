@@ -3,7 +3,10 @@
 
 ## To-Do
 ---
-- [ ] Make a 
+- [ ] Make a custom button with proper formatting and all
+	- [ ] Make it use the theme
+	- [ ] Make the margin
+	- [ ] Make 
 ---
 - [ ] Make the visual identity of the game
 	- [X] Decide on the color palatte
