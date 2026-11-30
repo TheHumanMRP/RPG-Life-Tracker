@@ -51,8 +51,8 @@ func handle_right_click_menu_selection(selected_option: String) -> void:
 		"Add Task":
 			SignalBus.get_text_input_from_user.emit("What should be the name of the task?", "add_task", self)
 		"Go back to main menu":
-			
-			SignalBus.switch_scene.emit((load(Constants.PATH_TO_MAIN_MENU) as PackedScene).instantiate())
+			var main_menu_scene: Node = (load(Constants.PATH_TO_MAIN_MENU) as PackedScene).instantiate()
+			SignalBus.switch_scene.emit(main_menu_scene)
 
 	SignalBus.refresh_ui.emit()
 
