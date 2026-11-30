@@ -3,6 +3,8 @@
 
 ## To-Do
 ---
+- [ ] Make a 
+---
 - [ ] Make the visual identity of the game
 	- [X] Decide on the color palatte
 	- [X] Make the logo
