@@ -29,7 +29,6 @@ func _setup_signals() -> void:
 	quit_game_button.pressed.connect(_on_quit_game_button_pressed)
 	
 	SignalBus.right_click_menu_option_selected.connect(_on_right_click_menu_option_selected)
-	SignalBus.conformation_menu_option_selected.connect(_on_conformation_menu_option_selected)
 
 func _set_mouse_filters() -> void:
 	self.mouse_filter = Control.MOUSE_FILTER_STOP
@@ -80,15 +79,4 @@ func _on_right_click_menu_option_selected(request_sender: Node, option: String) 
 
 	match option:
 		"Quit Game":
-			SignalBus.popup_conformation_menu.emit(self, "Are you sure you want to quit the game?", "Yes", "No", "quit game")
-
-func _on_conformation_menu_option_selected(request_sender: Node, conformed: bool, tag: String) -> void:
-	if request_sender != self:
-		return
-
-	if not conformed:
-		return
-
-	match tag:
-		"quit game":
 			SignalBus.quit_game.emit()
