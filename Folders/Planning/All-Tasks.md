@@ -12,6 +12,7 @@
 	- [X] Decide on the color palatte
 	- [X] Make the logo
 	- [ ] Make the main menu bg
+		- [ ] Prepare multiple bgs using multiple tilemaps
 ---
 - [ ] Publish the game demo on itch.io
 ---
