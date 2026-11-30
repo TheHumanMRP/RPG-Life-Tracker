@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c2clygfiofesu"
-path="res://.godot/imported/main-menu-bg.png-b5976d030cf423a188b0e046504b61ed.ctex"
+uid="uid://f1pqqksdl63w"
+path="res://.godot/imported/cancle_button.png-c37d93e253aacb5bd2ec73426d3d58ed.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Folders/Assets/UITheme/MainMenu/main-menu-bg.png"
-dest_files=["res://.godot/imported/main-menu-bg.png-b5976d030cf423a188b0e046504b61ed.ctex"]
+source_file="res://Folders/Assets/UIArt/Buttons/cancle_button.png"
+dest_files=["res://.godot/imported/cancle_button.png-c37d93e253aacb5bd2ec73426d3d58ed.ctex"]
 
 [params]
 
