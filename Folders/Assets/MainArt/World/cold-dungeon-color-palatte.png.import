@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d1h2tu21wmlwn"
-path="res://.godot/imported/RPG-Life-Tracker-Color-Palatte.png-8247ded417607f65743af7820dea3cff.ctex"
+uid="uid://c2f7of52m4cwv"
+path="res://.godot/imported/cold-dungeon-color-palatte.png-e9b164e0882d44088e696ff76ba316d6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Folders/Assets/RPG-Life-Tracker-Color-Palatte.png"
-dest_files=["res://.godot/imported/RPG-Life-Tracker-Color-Palatte.png-8247ded417607f65743af7820dea3cff.ctex"]
+source_file="res://Folders/Assets/MainArt/World/cold-dungeon-color-palatte.png"
+dest_files=["res://.godot/imported/cold-dungeon-color-palatte.png-e9b164e0882d44088e696ff76ba316d6.ctex"]
 
 [params]
 
