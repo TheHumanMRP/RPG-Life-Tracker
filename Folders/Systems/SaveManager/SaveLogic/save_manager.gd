@@ -3,8 +3,6 @@ extends Resource
 
 @export var save_path: String
 
-print("Hello Brother")
-
 func _init() -> void:
 
 	print("Save Manager: Init Called")
