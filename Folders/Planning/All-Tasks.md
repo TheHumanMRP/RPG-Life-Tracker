@@ -3,10 +3,8 @@
 
 ## To-Do
 ---
-- [ ] Make a custom button with proper formatting and all
-	- [ ] Make it use the theme
-	- [ ] Make the margin
-	- [ ] Change all the buttons to use custom buttons
+- [ ] Make the button have spacing on the outer edge of 2 px
+	- Done by 
 ---
 - [ ] Make the visual identity of the game
 	- [X] Decide on the color palatte
