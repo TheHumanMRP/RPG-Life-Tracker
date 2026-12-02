@@ -4,7 +4,8 @@
 ## To-Do
 ---
 - [ ] Make a cold dungeon tilemap
-	- [ ] 
+	- [ ] Make the 4 corners
+	- [ ] Make the 4 edges
 ---
 - [ ] Make the visual identity of the game
 	- [X] Decide on the color palatte
