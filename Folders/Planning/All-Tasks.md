@@ -3,16 +3,13 @@
 
 ## To-Do
 ---
-- [ ] Make the button have spacing on the outer edge of 2 px
-	- Done by 
----
 - [ ] Make the visual identity of the game
 	- [X] Decide on the color palatte
 	- [X] Make the logo
 	- [ ] Make the main menu bg
 		- [ ] Prepare multiple bgs using multiple tilemaps
 ---
-- [ ] Publish the game demo on itch.io
+- [x] Publish the game demo on itch.io
 ---
 - [ ] Make the procedural generation
 	- [ ] Make 2 rooms with tilemap
@@ -28,6 +25,9 @@
 
 ## Completed Tasks
 ---
+- [x] Make the button have spacing on the outer edge of 2 px
+	- Done by extending the margins of the texture in the theme
+
 - [X] Wipe out the entire old dungeon system and start building it from scratch cause the old architecture is holding me back
 
 - [X] Refactor the entire dungeon_level to the new `DungeonResource` resource
