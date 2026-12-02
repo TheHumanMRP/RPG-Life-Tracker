@@ -3,7 +3,10 @@ extends Resource
 
 @export var save_path: String
 
+print("Hello Brother")
+
 func _init() -> void:
+
 	print("Save Manager: Init Called")
 
 	save_path = get_save_file_path()
@@ -30,14 +33,15 @@ func delete_save_file() -> void:
 
 func load_data() -> SaveData:
 	# delete_save_file()
+
 	if not FileAccess.file_exists(save_path):
 		return SaveData.new()
 
 	return ResourceLoader.load(save_path)
 
-func save_data(save_info: SaveData) -> void:	
+func save_data(save_info: SaveData) -> void:
 	_ensure_file_exists()
-	
+
 	var err = ResourceSaver.save(save_info, save_path)
 
 	if err != OK:
