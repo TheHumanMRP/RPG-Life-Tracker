@@ -3,7 +3,8 @@
 
 ## To-Do
 ---
-- [ ] Make a tilemap
+- [ ] Make a cold dungeon tilemap
+	- [ ] 
 ---
 - [ ] Make the visual identity of the game
 	- [X] Decide on the color palatte
@@ -19,6 +20,7 @@
 - [ ] Add pixel art for text input cancel button
 ---
 - [ ] Add transitions when changing scenes
+---
 
 ## Completed Tasks
 ---
