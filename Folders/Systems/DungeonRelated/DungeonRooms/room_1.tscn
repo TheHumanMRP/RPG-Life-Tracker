@@ -1,5 +1,27 @@
-[gd_scene format=3 uid="uid://b0fsly2l8nwi5"]
+[gd_scene format=4 uid="uid://b0fsly2l8nwi5"]
+
+[ext_resource type="Texture2D" uid="uid://co713s6fkms1e" path="res://Folders/Assets/MainArt/World/ColdDungoen/rpg-life-tracker-cold-dungeon-tilemap.png" id="1_iqsi8"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jubhh"]
+texture = ExtResource("1_iqsi8")
+separation = Vector2i(2, 2)
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_yhg4d"]
+tile_size = Vector2i(32, 32)
+sources/0 = SubResource("TileSetAtlasSource_jubhh")
 
 [node name="Room1" type="Node2D" unique_id=1087340911]
 
 [node name="RoomTilemap" type="TileMapLayer" parent="." unique_id=1134245432]
+tile_map_data = PackedByteArray("AAD+////AAABAAAAAAD/////AAABAAAAAAAAAP//AAABAAAAAAABAP//AAABAAAAAAD9////AAAAAAAAAAACAP//AAACAAAAAAD9/wAAAAAAAAEAAAD9/wEAAAAAAAEAAAD9/wIAAAAAAAEAAAD9/wMAAAAAAAIAAAACAAMAAAACAAIAAAABAAMAAAABAAIAAAAAAAMAAAABAAIAAAD//wMAAAABAAIAAAD+/wMAAAABAAIAAAACAAAAAAACAAEAAAACAAEAAAACAAEAAAACAAIAAAACAAEAAAABAAAAAAABAAEAAAAAAAAAAAABAAEAAAD//wAAAAABAAEAAAD+/wAAAAABAAEAAAD+/wEAAAABAAEAAAD//wEAAAABAAEAAAAAAAEAAAABAAEAAAAAAAIAAAABAAEAAAABAAIAAAABAAEAAAABAAEAAAABAAEAAAD//wIAAAABAAEAAAD+/wIAAAABAAEAAAA=")
+tile_set = SubResource("TileSet_yhg4d")
