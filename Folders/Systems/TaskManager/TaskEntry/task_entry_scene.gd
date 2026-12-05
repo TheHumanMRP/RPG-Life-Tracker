@@ -12,8 +12,8 @@ var task_status: All_Enums.TASK_STATUS
 # Setup
 # ===============================================================
 func _ready() -> void:
-	task_status_option_button.item_selected.connect(_on_task_completed_status_changed)
-	
+	task_status_option_button.item_selected.connect(_on_task_status_changed)
+
 	self.mouse_filter = Control.MOUSE_FILTER_STOP
 
 	SignalBus.text_input_submitted_by_user.connect(_on_text_input_submitted_by_user)
@@ -44,10 +44,8 @@ func refresh() -> void:
 # ===============================================================
 # STATUS MANAGEMENT
 # ===============================================================
-func _on_task_completed_status_changed(option_button_index: int) -> void:
-	var new_status: String = (
-		task_status_option_button.get_item_text(option_button_index)
-	)
+func _on_task_status_changed(option_button_index: int) -> void:
+	var new_status: String = (task_status_option_button.get_item_text(option_button_index))
 
 	# Set the status by grabbing the value from the constants
 	InfoGetter.get_task_manager().set_task_status(task_id, Constants.TASK_STATUS_OPTIONS[new_status])
@@ -58,7 +56,6 @@ func _on_task_completed_status_changed(option_button_index: int) -> void:
 # ===============================================================
 func _refresh_ui() -> void:
 	_refresh_task_name()
-	_refresh_status_option_button()
 
 
 func _refresh_task_name() -> void:
@@ -92,12 +89,12 @@ func _detect_right_mouse_click(event: InputEvent) -> void:
 	# Check if it's the right mouse button and it was just pressed down
 	if event.button_index != MOUSE_BUTTON_RIGHT or not event.pressed:
 		return
-	
+
 	_open_right_click_menu()
 
 func _get_list_of_right_click_menu_options() -> Array[String]:
 	var list_of_options: Array[String] = Constants.TASK_MANAGER_RIGHT_CLICK_MENU_OPTIONS.duplicate()
-	
+
 	for option in Constants.TASK_ITEM_SCENE_EXTRA_OPTIONS:
 		list_of_options.push_front(option)
 
@@ -109,7 +106,7 @@ func _open_right_click_menu() -> void:
 func _on_right_click_menu_option_selected(request_sender: Node, selected_option: String) -> void:
 	if request_sender != self:
 		return
-	
+
 	if selected_option in Constants.TASK_MANAGER_RIGHT_CLICK_MENU_OPTIONS:
 		get_tree().get_first_node_in_group("task_manager_ui").handle_right_click_menu_selection(selected_option)
 		return
@@ -133,10 +130,10 @@ func _handle_renaming_of_task() -> void:
 func _on_conformation_menu_option_selected(request_sender: Node, conformed: bool, tag: String) -> void:
 	if request_sender != self:
 		return
-	
+
 	if not conformed:
 		return
-	
+
 	if tag == "remove task":
 		InfoGetter.get_task_manager().remove_task(task_id)
 		SignalBus.refresh_ui.emit()
@@ -145,7 +142,7 @@ func _on_conformation_menu_option_selected(request_sender: Node, conformed: bool
 func _on_text_input_submitted_by_user(text_sumitted: String, tag: String, request_sender: Node) -> void:
 	if request_sender != self:
 		return
-	
+
 	if tag == "rename task":
 		_get_task().task_name = text_sumitted
 		SignalBus.refresh_ui.emit()
