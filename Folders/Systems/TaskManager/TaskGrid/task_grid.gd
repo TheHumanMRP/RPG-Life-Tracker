@@ -6,7 +6,7 @@ func _init() -> void:
 	SignalBus.refresh_ui.connect(_on_refresh_ui)
 
 func _on_refresh_ui() -> void:
-	var all_tasks = InfoGetter.get_save_data().tasks_save_data.all_tasks
+	var all_tasks: Array[Task] = InfoGetter.get_save_data().tasks_save_data.all_tasks
 
 	var task_vbox_container_children: Array[Node] = task_vbox_container.get_children()
 
@@ -23,7 +23,7 @@ func _on_refresh_ui() -> void:
 			task_vbox_container_children.pop_at(0)
 
 	for i in all_tasks.size():
-		task_vbox_container_children[i].setup(all_tasks[i])
+		task_vbox_container_children[i].setup(all_tasks[i].task_id)
 
 
 func _get_task_scene_preload() -> PackedScene:
