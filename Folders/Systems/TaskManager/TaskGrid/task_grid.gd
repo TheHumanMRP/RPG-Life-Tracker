@@ -11,8 +11,8 @@ func _on_refresh_ui() -> void:
 	var task_vbox_container_children: Array[Node] = task_vbox_container.get_children()
 
 	if all_tasks.size() != task_vbox_container_children.size():
-		if all_tasks.size() < task_vbox_container_children:
-			while  all_tasks.size()
+		while all_tasks.size() > task_vbox_container_children.size():
+			
 
 	for child in task_vbox_container.get_children():
 		child.queue_free()
