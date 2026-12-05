@@ -3,7 +3,8 @@
 
 ## To-Do
 ---
-- [ ] make the 
+- [ ] Make the task manager update properly
+	- [ ] Fix the update ui in task_grid to update the existing 
 ---
 - [ ] Make a cold dungeon tilemap
 	- [ ] Make the 4 corners
