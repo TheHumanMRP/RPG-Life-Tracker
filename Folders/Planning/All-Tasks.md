@@ -4,7 +4,8 @@
 ## To-Do
 ---
 - [ ] Make the task manager update properly
-	- [ ] Fix the update ui in task_grid to update the existing 
+	- [ ] Make the selection update properly and save and load across saves in task_entry_scene 
+	- [X] Fix the update ui in task_grid to update the existing entires instead of rebuilding everything everytime
 ---
 - [ ] Make a cold dungeon tilemap
 	- [ ] Make the 4 corners
