@@ -19,7 +19,7 @@ theme = ExtResource("1_fv8me")
 script = ExtResource("1_n75gt")
 question_label = NodePath("MarginContainer/VBoxContainer/Question_label")
 user_input_line_edit = NodePath("MarginContainer/VBoxContainer/UserInputTextLine")
-cancle_button = NodePath("")
+cancle_button = NodePath("Control/CancelButton")
 
 [node name="Control" type="Control" parent="." unique_id=492161205]
 layout_mode = 2
