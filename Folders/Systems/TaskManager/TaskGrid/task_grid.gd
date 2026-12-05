@@ -21,13 +21,10 @@ func _on_refresh_ui() -> void:
 
 		while all_tasks.size() < task_vbox_container.size():
 			task_vbox_container_children[0].queue_free()
-			task_vbox_container_children[0].pop
+			task_vbox_container_children.pop_at(0)
 
-	for child in task_vbox_container.get_children():
-		child.queue_free()
-
-
-	for task in all_tasks:
+	for i in all_tasks.size():
+		
 
 
 func _get_task_scene_preload() -> PackedScene:
