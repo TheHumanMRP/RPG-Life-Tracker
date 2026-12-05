@@ -16,12 +16,15 @@ func _on_refresh_ui() -> void:
 
 		while all_tasks.size() > task_vbox_container_children.size():
 			var task_scene: Node = packed_task_scene.instantiate()
-
 			task_vbox_container.add_child(task_scene)
+			task_vbox_container_children.append(task_scene)
 
 		while all_tasks.size() < task_vbox_container_children.size():
 			task_vbox_container_children[0].queue_free()
 			task_vbox_container_children.pop_at(0)
+
+	for i in all_tasks.size():
+		task_vbox_container_children[i].setup()
 
 
 
