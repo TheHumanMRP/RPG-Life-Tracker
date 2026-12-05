@@ -21,15 +21,9 @@ func _ready() -> void:
 
 	SignalBus.right_click_menu_option_selected.connect(_on_right_click_menu_option_selected)
 
-	refresh()
-
-
-func setup(new_task_id: int) -> void:
+func refresh(new_task_id: int) -> void:
 	task_id = new_task_id
-	refresh()
 
-
-func refresh() -> void:
 	var task: Task = _get_task()
 
 	if task == null:
