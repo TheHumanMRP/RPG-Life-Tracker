@@ -21,6 +21,10 @@ func _ready() -> void:
 
 	SignalBus.right_click_menu_option_selected.connect(_on_right_click_menu_option_selected)
 
+	_refresh_status_option_button()
+
+
+
 func refresh(new_task_id: int) -> void:
 	task_id = new_task_id
 

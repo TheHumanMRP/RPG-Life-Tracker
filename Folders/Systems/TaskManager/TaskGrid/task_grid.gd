@@ -23,7 +23,7 @@ func _on_refresh_ui() -> void:
 			task_vbox_container_children.pop_at(0)
 
 	for i in all_tasks.size():
-		task_vbox_container_children[i].setup(all_tasks[i].task_id)
+		task_vbox_container_children[i].update(all_tasks[i].task_id)
 
 
 func _get_task_scene_preload() -> PackedScene:
