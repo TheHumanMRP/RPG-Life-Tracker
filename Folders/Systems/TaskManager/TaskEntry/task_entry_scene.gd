@@ -43,9 +43,8 @@ func refresh(new_task_id: int) -> void:
 # STATUS MANAGEMENT
 # ===============================================================
 func _on_task_status_changed(option_button_index: int) -> void:
-	var new_status: String = (task_status_option_button.get_item_text(option_button_index))
+	var new_status: String = task_status_option_button.get_item_text(option_button_index)
 
-	# Set the status by grabbing the value from the constants
 	InfoGetter.get_task_manager().set_task_status(task_id, Constants.TASK_STATUS_OPTIONS[new_status])
 
 
