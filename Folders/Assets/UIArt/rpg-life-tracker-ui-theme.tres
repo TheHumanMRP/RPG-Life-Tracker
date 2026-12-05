@@ -34,12 +34,33 @@ texture_margin_bottom = 6.0
 color = Color(1, 1, 1, 1)
 thickness = 2
 
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tvq0m"]
+texture = ExtResource("2_jqll8")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rv4w4"]
+texture = ExtResource("3_7273y")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
+
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_yntfl"]
+texture = ExtResource("4_h40qw")
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_2d5wt"]
 texture = ExtResource("5_l21eh")
-texture_margin_left = 4.0
-texture_margin_top = 4.0
-texture_margin_right = 4.0
-texture_margin_bottom = 4.0
+texture_margin_left = 6.0
+texture_margin_top = 6.0
+texture_margin_right = 6.0
+texture_margin_bottom = 6.0
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_f70ks"]
 texture = ExtResource("5_l21eh")
@@ -55,6 +76,9 @@ Button/styles/hover = SubResource("StyleBoxTexture_73qvp")
 Button/styles/normal = SubResource("StyleBoxTexture_doy41")
 Button/styles/pressed = SubResource("StyleBoxTexture_w1p51")
 HSeparator/styles/separator = SubResource("StyleBoxLine_l67cu")
-PanelContainer/styles/panel = SubResource("StyleBoxTexture_yntfl")
+OptionButton/styles/hover = SubResource("StyleBoxTexture_tvq0m")
+OptionButton/styles/normal = SubResource("StyleBoxTexture_rv4w4")
+OptionButton/styles/pressed = SubResource("StyleBoxTexture_yntfl")
+PanelContainer/styles/panel = SubResource("StyleBoxTexture_2d5wt")
 PopupMenu/font_sizes/font_size = 25
 PopupMenu/styles/panel = SubResource("StyleBoxTexture_f70ks")
