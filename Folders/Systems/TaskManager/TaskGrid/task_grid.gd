@@ -8,7 +8,7 @@ func _init() -> void:
 func _on_refresh_ui() -> void:
 	var all_tasks = InfoGetter.get_save_data().tasks_save_data.all_tasks
 
-	
+	if all_tasks.size() > 
 
 	for child in task_vbox_container.get_children():
 		child.queue_free()
