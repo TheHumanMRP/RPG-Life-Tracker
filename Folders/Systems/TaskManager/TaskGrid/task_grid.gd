@@ -10,21 +10,23 @@ func _on_refresh_ui() -> void:
 
 	var task_vbox_container_children: Array[Node] = task_vbox_container.get_children()
 
+
 	if all_tasks.size() != task_vbox_container_children.size():
+		var packed_task_scene: PackedScene = _get_task_scene_preload()
+
 		while all_tasks.size() > task_vbox_container_children.size():
-			
+			var task_scene: Node = packed_task_scene.instantiate()
+
+			task_vbox_container.add_child(task_scene)
+
+		while all_tasks.size() < task
 
 	for child in task_vbox_container.get_children():
 		child.queue_free()
 
-	var packed_task_scene: PackedScene = _get_task_scene_preload()
 
 	for task in all_tasks:
-		var task_scene: Node = packed_task_scene.instantiate()
 
-		task_scene.setup(task.task_id)
-
-		task_vbox_container.add_child(task_scene)
 
 func _get_task_scene_preload() -> PackedScene:
 	return load(Constants.PATH_TO_TASK_ENTRY_SCENE)
