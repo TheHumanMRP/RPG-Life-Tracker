@@ -27,6 +27,7 @@ const TASK_STATUS_OPTIONS: Dictionary[String, All_Enums.TASK_STATUS] = {
 	"To-Do": All_Enums.TASK_STATUS.ToDo,
 	"Completed": All_Enums.TASK_STATUS.Completed,
 }
+const MAX_TASK_LOAD_AT_ONCE: int = 50
 
 # ==============================================================================
 # RIGHT-CLICK MENU OPTIONS
