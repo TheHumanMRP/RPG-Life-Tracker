@@ -10,7 +10,6 @@ func _on_refresh_ui() -> void:
 
 	var task_vbox_container_children: Array[Node] = task_vbox_container.get_children()
 
-
 	if all_tasks.size() != task_vbox_container_children.size():
 		var packed_task_scene: PackedScene = _get_task_scene_preload()
 
@@ -24,10 +23,7 @@ func _on_refresh_ui() -> void:
 			task_vbox_container_children.pop_at(0)
 
 	for i in all_tasks.size():
-		task_vbox_container_children[i].setup()
-
-
-
+		task_vbox_container_children[i].setup(all_tasks[i])
 
 
 func _get_task_scene_preload() -> PackedScene:
