@@ -19,7 +19,9 @@ func _on_refresh_ui() -> void:
 
 			task_vbox_container.add_child(task_scene)
 
-		while all_tasks.size() < task
+		while all_tasks.size() < task_vbox_container.size():
+			task_vbox_container_children[0].queue_free()
+			task_vbox_container_children[0].pop
 
 	for child in task_vbox_container.get_children():
 		child.queue_free()
