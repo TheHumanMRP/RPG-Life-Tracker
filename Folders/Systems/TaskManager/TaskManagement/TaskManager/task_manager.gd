@@ -51,11 +51,7 @@ func add_task(task_name: String) -> int:
 
 	new_task.setup(task_name, task_data.max_task_id)
 
-	print(task_data.all_tasks)
-
 	task_data.all_tasks.append(new_task)
-
-	print(task_data.all_tasks)
 
 	task_data.max_task_id += 1
 
@@ -141,3 +137,4 @@ func print_all_tasks() -> void:
 
 func tasks_changed() -> void:
 	SignalBus.save_game.emit()
+	SignalBus.refresh_ui.emit()
