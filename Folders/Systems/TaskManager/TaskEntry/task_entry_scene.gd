@@ -49,10 +49,10 @@ func _on_task_status_changed(option_button_index: int) -> void:
 
 	InfoGetter.get_task_manager().set_task_status(task_id, task_status)
 
-	if task_status == All_Enums.TASK_STATUS.Completed:
+	if new_task_status == All_Enums.TASK_STATUS.Completed:
 		self.modulate.a = 0.5
 
-	if task_status == All_Enums.TASK_STATUS.ToDo:
+	if new_task_status == All_Enums.TASK_STATUS.ToDo:
 		self.modulate.a = 1
 
 
